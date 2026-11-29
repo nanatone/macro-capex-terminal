@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-11-28 14:18:59 CST",
+    "updated_at": "2026-11-29 13:38:21 CST",
     "equity_quote_date": "2026-11-27 (T-1已收盘前复权)",
     "benchmark_note": "沪深300 (000300.SH): 4063.06 (+4.17%)",
     "data_source": "FRED API (9项) + ChinaMoney/AkShare (7项) + 跨资产比价(4项) + SHFE/INE/SGE大宗期现库存(6项)",
