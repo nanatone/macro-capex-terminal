@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated_at": "2026-12-04 20:58:20 CST",
+    "updated_at": "2026-12-05 14:00:45 CST",
     "equity_quote_date": "2026-12-04 (T-1已收盘前复权)",
     "benchmark_note": "沪深300 (000300.SH): 4005.79 (-1.33%)",
     "data_source": "FRED API (9项) + ChinaMoney/AkShare (7项) + 跨资产比价(4项) + SHFE/INE/SGE大宗期现库存(6项)",
-    "market_regime": "海外实际利率2.91% + 国内资产荒(中债1.56%) + 1大宗低库存Back共振 · 哑铃 55:45（含缓存指标）",
+    "market_regime": "海外实际利率2.95% + 国内资产荒(中债1.56%) + 1大宗低库存Back共振 · 哑铃 55:45（含缓存指标）",
     "regime_code": "PRO_EIGHT_DIM_UNIFIED",
     "data_quality_note": "本次未刷新（使用缓存）：沪深300 股债风险溢价 (ERP)。 大宗期现基差/库存分位(6大品种)与科技CapEx三阶段产业链已联动核验；双视角晨报由八维规则引擎动态合成。"
   },
@@ -13,20 +13,19 @@
       "dgs10": {
         "name": "10Y 美债名义收益率",
         "code": "DGS10",
-        "value": 5.07,
+        "value": 5.08,
         "unit": "%",
         "freq": "daily",
         "window_label": "近3年历史分位数",
         "chg_1d_bp": 1.0,
-        "chg_5d_bp": 16.0,
+        "chg_5d_bp": 23.0,
         "percentile_3y": 97,
         "threshold_warn": 4.35,
         "role": "DCF分母总锚：名义利率 = 实际利率(DFII10) + 通胀预期(T10YIE)",
         "url": "https://fred.stlouisfed.org/series/DGS10",
         "data_status": "updated",
-        "observation_date": "2026-12-02",
+        "observation_date": "2026-12-03",
         "trend_10d": [
-          5.07,
           5.04,
           4.92,
           4.92,
@@ -35,87 +34,8 @@
           4.94,
           4.93,
           5.06,
-          5.07
-        ],
-        "trend_dates": [
-          "11-18",
-          "11-19",
-          "11-20",
-          "11-23",
-          "11-24",
-          "11-25",
-          "11-27",
-          "11-30",
-          "12-01",
-          "12-02"
-        ]
-      },
-      "dfii10": {
-        "name": "10Y TIPS 实际利率",
-        "code": "DFII10",
-        "value": 2.91,
-        "unit": "%",
-        "freq": "daily",
-        "window_label": "近3年历史分位数",
-        "chg_1d_bp": 3.0,
-        "chg_5d_bp": 12.0,
-        "percentile_3y": 99,
-        "threshold_warn": 2.2,
-        "role": "DCF真实分母端：剔除通胀后的全球科技成长股与黄金真实无风险贴现率",
-        "url": "https://fred.stlouisfed.org/series/DFII10",
-        "data_status": "updated",
-        "observation_date": "2026-12-02",
-        "trend_10d": [
-          2.88,
-          2.88,
-          2.77,
-          2.79,
-          2.79,
-          2.73,
-          2.79,
-          2.78,
-          2.88,
-          2.91
-        ],
-        "trend_dates": [
-          "11-18",
-          "11-19",
-          "11-20",
-          "11-23",
-          "11-24",
-          "11-25",
-          "11-27",
-          "11-30",
-          "12-01",
-          "12-02"
-        ]
-      },
-      "t10yie": {
-        "name": "10Y 盈亏平衡通胀预期",
-        "code": "T10YIE",
-        "value": 2.13,
-        "unit": "%",
-        "freq": "daily",
-        "window_label": "近3年历史分位数",
-        "chg_1d_bp": -3.0,
-        "chg_5d_bp": 1.0,
-        "percentile_3y": 4,
-        "threshold_warn": 2.45,
-        "role": "DCF分子端与大宗再通胀映射：隐含通胀与增长预期（急跌<1.9%预示衰退交易）",
-        "url": "https://fred.stlouisfed.org/series/T10YIE",
-        "data_status": "updated",
-        "observation_date": "2026-12-03",
-        "trend_10d": [
-          2.16,
-          2.15,
-          2.13,
-          2.12,
-          2.12,
-          2.15,
-          2.15,
-          2.18,
-          2.16,
-          2.13
+          5.07,
+          5.08
         ],
         "trend_dates": [
           "11-19",
@@ -128,6 +48,86 @@
           "12-01",
           "12-02",
           "12-03"
+        ]
+      },
+      "dfii10": {
+        "name": "10Y TIPS 实际利率",
+        "code": "DFII10",
+        "value": 2.95,
+        "unit": "%",
+        "freq": "daily",
+        "window_label": "近3年历史分位数",
+        "chg_1d_bp": 4.0,
+        "chg_5d_bp": 22.0,
+        "percentile_3y": 99,
+        "threshold_warn": 2.2,
+        "role": "DCF真实分母端：剔除通胀后的全球科技成长股与黄金真实无风险贴现率",
+        "url": "https://fred.stlouisfed.org/series/DFII10",
+        "data_status": "updated",
+        "observation_date": "2026-12-03",
+        "trend_10d": [
+          2.88,
+          2.77,
+          2.79,
+          2.79,
+          2.73,
+          2.79,
+          2.78,
+          2.88,
+          2.91,
+          2.95
+        ],
+        "trend_dates": [
+          "11-19",
+          "11-20",
+          "11-23",
+          "11-24",
+          "11-25",
+          "11-27",
+          "11-30",
+          "12-01",
+          "12-02",
+          "12-03"
+        ]
+      },
+      "t10yie": {
+        "name": "10Y 盈亏平衡通胀预期",
+        "code": "T10YIE",
+        "value": 2.11,
+        "unit": "%",
+        "freq": "daily",
+        "window_label": "近3年历史分位数",
+        "chg_1d_bp": -2.0,
+        "chg_5d_bp": -4.0,
+        "percentile_3y": 3,
+        "threshold_warn": 2.45,
+        "role": "DCF分子端与大宗再通胀映射：隐含通胀与增长预期（急跌<1.9%预示衰退交易）",
+        "url": "https://fred.stlouisfed.org/series/T10YIE",
+        "data_status": "updated",
+        "observation_date": "2026-12-04",
+        "trend_10d": [
+          2.15,
+          2.13,
+          2.12,
+          2.12,
+          2.15,
+          2.15,
+          2.18,
+          2.16,
+          2.13,
+          2.11
+        ],
+        "trend_dates": [
+          "11-20",
+          "11-23",
+          "11-24",
+          "11-25",
+          "11-27",
+          "11-30",
+          "12-01",
+          "12-02",
+          "12-03",
+          "12-04"
         ]
       },
       "t10y2y": {
@@ -137,16 +137,15 @@
         "unit": "%",
         "freq": "daily",
         "window_label": "近3年历史分位数",
-        "chg_1d_bp": 1.0,
-        "chg_5d_bp": -2.0,
+        "chg_1d_bp": 0.0,
+        "chg_5d_bp": -3.0,
         "percentile_3y": 36,
         "threshold_warn": 0.5,
         "role": "收益率曲线形态与长债期限溢价(Term Premium)周期",
         "url": "https://fred.stlouisfed.org/series/T10Y2Y",
         "data_status": "updated",
-        "observation_date": "2026-12-03",
+        "observation_date": "2026-12-04",
         "trend_10d": [
-          0.28,
           0.29,
           0.29,
           0.28,
@@ -155,10 +154,10 @@
           0.19,
           0.22,
           0.21,
+          0.22,
           0.22
         ],
         "trend_dates": [
-          "11-19",
           "11-20",
           "11-23",
           "11-24",
@@ -167,7 +166,8 @@
           "11-30",
           "12-01",
           "12-02",
-          "12-03"
+          "12-03",
+          "12-04"
         ]
       },
       "effr": {
@@ -184,7 +184,7 @@
         "role": "美联储短端政策利率基准与全球大宗贸易融资资金成本锚",
         "url": "https://fred.stlouisfed.org/series/EFFR",
         "data_status": "updated",
-        "observation_date": "2026-12-02",
+        "observation_date": "2026-12-03",
         "trend_10d": [
           3.88,
           3.88,
@@ -192,50 +192,10 @@
           3.88,
           3.88,
           3.88,
-          3.88,
+          3.89,
           3.89,
           3.89,
           3.89
-        ],
-        "trend_dates": [
-          "11-18",
-          "11-19",
-          "11-20",
-          "11-23",
-          "11-24",
-          "11-25",
-          "11-27",
-          "11-30",
-          "12-01",
-          "12-02"
-        ]
-      },
-      "rrp": {
-        "name": "美联储隔夜逆回购 (ON RRP)",
-        "code": "RRPONTSYD",
-        "value": 0.94,
-        "unit": "十亿美元",
-        "freq": "daily",
-        "window_label": "近3年历史分位数",
-        "chg_1d_bp": 0.1,
-        "chg_5d_bp": 0.6,
-        "percentile_3y": 18,
-        "threshold_warn": 200.0,
-        "role": "美元非银超额流动性第一道缓冲池（耗尽后QT直接抽离银行准备金）",
-        "url": "https://fred.stlouisfed.org/series/RRPONTSYD",
-        "data_status": "updated",
-        "observation_date": "2026-12-03",
-        "trend_10d": [
-          0.41,
-          0.4,
-          0.35,
-          0.3,
-          0.3,
-          0.35,
-          0.24,
-          0.57,
-          0.88,
-          0.94
         ],
         "trend_dates": [
           "11-19",
@@ -248,6 +208,46 @@
           "12-01",
           "12-02",
           "12-03"
+        ]
+      },
+      "rrp": {
+        "name": "美联储隔夜逆回购 (ON RRP)",
+        "code": "RRPONTSYD",
+        "value": 0.5,
+        "unit": "十亿美元",
+        "freq": "daily",
+        "window_label": "近3年历史分位数",
+        "chg_1d_bp": -0.4,
+        "chg_5d_bp": 0.2,
+        "percentile_3y": 11,
+        "threshold_warn": 200.0,
+        "role": "美元非银超额流动性第一道缓冲池（耗尽后QT直接抽离银行准备金）",
+        "url": "https://fred.stlouisfed.org/series/RRPONTSYD",
+        "data_status": "updated",
+        "observation_date": "2026-12-04",
+        "trend_10d": [
+          0.4,
+          0.35,
+          0.3,
+          0.3,
+          0.35,
+          0.24,
+          0.57,
+          0.88,
+          0.94,
+          0.5
+        ],
+        "trend_dates": [
+          "11-20",
+          "11-23",
+          "11-24",
+          "11-25",
+          "11-27",
+          "11-30",
+          "12-01",
+          "12-02",
+          "12-03",
+          "12-04"
         ]
       },
       "tga": {
@@ -337,16 +337,15 @@
         "unit": "%",
         "freq": "daily",
         "window_label": "近3年历史分位数",
-        "chg_1d_bp": -3.0,
+        "chg_1d_bp": 0.0,
         "chg_5d_bp": -29.0,
         "percentile_3y": 90,
         "threshold_warn": 4.0,
         "role": "跨市场信用风险溢价与全球套息交易(Carry Trade)去杠杆温度计",
         "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
         "data_status": "updated",
-        "observation_date": "2026-12-02",
+        "observation_date": "2026-12-03",
         "trend_10d": [
-          3.52,
           3.76,
           3.63,
           3.72,
@@ -355,10 +354,10 @@
           3.68,
           3.6,
           3.51,
+          3.48,
           3.48
         ],
         "trend_dates": [
-          "11-19",
           "11-20",
           "11-23",
           "11-24",
@@ -367,7 +366,8 @@
           "11-27",
           "11-30",
           "12-01",
-          "12-02"
+          "12-02",
+          "12-03"
         ]
       }
     },
@@ -535,20 +535,19 @@
       "us_cn_spread": {
         "name": "中美 10Y 国债利差 (中-美)",
         "code": "CN10Y-US10Y",
-        "value": -3.52,
+        "value": -3.45,
         "unit": "%",
         "freq": "daily",
         "window_label": "近3年历史分位数",
-        "chg_1d_bp": -0.3,
-        "chg_5d_bp": -26.4,
-        "percentile_3y": 2,
+        "chg_1d_bp": 7.0,
+        "chg_5d_bp": -10.9,
+        "percentile_3y": 5,
         "threshold_warn": -2.2,
         "role": "跨境资本流动、人民币汇率稳汇率约束与港股离岸市场分母端锚",
         "url": "https://yield.chinabond.com.cn/",
         "data_status": "updated",
-        "observation_date": "2026-12-03",
+        "observation_date": "2026-12-04",
         "trend_10d": [
-          -3.46,
           -3.34,
           -3.33,
           -3.32,
@@ -557,10 +556,10 @@
           -3.35,
           -3.5,
           -3.52,
-          -3.52
+          -3.52,
+          -3.45
         ],
         "trend_dates": [
-          "11-19",
           "11-20",
           "11-23",
           "11-24",
@@ -569,7 +568,8 @@
           "11-30",
           "12-01",
           "12-02",
-          "12-03"
+          "12-03",
+          "12-04"
         ]
       },
       "m1_m2_diff": {
@@ -634,10 +634,10 @@
         "id": "dxy",
         "name": "美元指数 (DXY)",
         "code": "ICE: DXY",
-        "value": 105.22,
+        "value": 104.95,
         "unit": "",
-        "change": "+0.17%",
-        "trend": "up",
+        "change": "-0.09%",
+        "trend": "down",
         "signal": "美元偏强震荡 · 留意计价弹性",
         "spark": [
           104.32,
@@ -649,7 +649,7 @@
           104.74,
           104.84,
           105.04,
-          105.22
+          104.95
         ],
         "role": "全球大宗商品计价货币总锚与非美市场跨境资本流动压力表",
         "data_status": "updated",
@@ -683,11 +683,11 @@
         "id": "cop_gold",
         "name": "铜金比 (Copper/Gold)",
         "code": "COMEX HG / GC",
-        "value": 3.35,
+        "value": 3.28,
         "unit": "",
-        "change": "+0.02",
-        "trend": "up",
-        "signal": "制造业与电网用铜回暖",
+        "change": "-0.05",
+        "trend": "down",
+        "signal": "避险强于顺周期 · 紧盯电网/AIDC拉动",
         "spark": [
           3.42,
           3.37,
@@ -698,7 +698,7 @@
           3.39,
           3.38,
           3.33,
-          3.35
+          3.28
         ],
         "role": "全球制造业景气度、特高压电网CapEx与AIDC数据中心用铜密度领先风向标",
         "data_status": "updated",
@@ -732,9 +732,9 @@
         "id": "gold_oil",
         "name": "金油比 (Gold/WTI)",
         "code": "XAU / WTI",
-        "value": 44.7,
+        "value": 46.0,
         "unit": "x",
-        "change": "+0.1x",
+        "change": "+1.4x",
         "trend": "up",
         "signal": "避险溢价相对走扩",
         "spark": [
@@ -747,7 +747,7 @@
           42.1,
           42.2,
           44.6,
-          44.7
+          46.0
         ],
         "role": "衡量货币避险溢价 vs 工业实体能源需求与再通胀交易的温度计",
         "data_status": "updated",
@@ -836,8 +836,8 @@
         "status": "warning",
         "status_label": "实际利率承压",
         "trigger_condition": "10Y美债>=4.35% 或 实际利率>=2.20% 或 5日>=+12bp",
-        "current_reading": "名义 5.07% (5日+16.0bp) | 实际 2.91% + 通胀 2.13%",
-        "action_instruction": "10Y美债报5.07%（近5日上冲+16.0bp），拆解看10Y TIPS实际利率高达2.91%、通胀预期2.13%。高实际利率直接抬升DCF无风险分母，压制远期现金流占比高但无当期业绩的纯概念股；海外债久期宜控制在短端。"
+        "current_reading": "名义 5.08% (5日+23.0bp) | 实际 2.95% + 通胀 2.11%",
+        "action_instruction": "10Y美债报5.08%（近5日上冲+23.0bp），拆解看10Y TIPS实际利率高达2.95%、通胀预期2.11%。高实际利率直接抬升DCF无风险分母，压制远期现金流占比高但无当期业绩的纯概念股；海外债久期宜控制在短端。"
       },
       {
         "id": "RULE_US_LIQUIDITY_BUFFER",
@@ -845,8 +845,8 @@
         "status": "danger",
         "status_label": "准备金逼近临界",
         "trigger_condition": "(RRP<200B且TGA>750B) 或 准备金<3000B 或 HY利差>=4%",
-        "current_reading": "准备金 2905.42B | RRP 0.94B | TGA 962.7B | HY利差 3.48%",
-        "action_instruction": "ON RRP蓄水池仅剩0.94B（近乎耗尽），叠加财政部TGA高达962.7B抽水，直接导致美联储商业银行准备金降至2905.42B（低于3000B充裕线），高收益债利差报3.48%。警惕华尔街回购利率跳升与海外高Beta资产去杠杆波动。"
+        "current_reading": "准备金 2905.42B | RRP 0.5B | TGA 962.7B | HY利差 3.48%",
+        "action_instruction": "ON RRP蓄水池仅剩0.5B（近乎耗尽），叠加财政部TGA高达962.7B抽水，直接导致美联储商业银行准备金降至2905.42B（低于3000B充裕线），高收益债利差报3.48%。警惕华尔街回购利率跳升与海外高Beta资产去杠杆波动。"
       },
       {
         "id": "RULE_CROSS_BORDER_FX",
@@ -854,8 +854,8 @@
         "status": "warning",
         "status_label": "深度倒挂约束",
         "trigger_condition": "中美10Y利差 <= -2.20% 触发外部稳汇率与离岸分母约束",
-        "current_reading": "中美利差 -3.52% (中债1.56% - 美债5.07%)",
-        "action_instruction": "中美10Y利差深度倒挂至-3.52%（中债1.56% vs 美债5.07%），外部稳汇率（USD/CNH）约束国内央行大幅降息空间，同时压制离岸港股分母端外资回流；权益配置宜偏重内需自主可控、上游紧缺资源与A股红利底仓。"
+        "current_reading": "中美利差 -3.45% (中债1.56% - 美债5.08%)",
+        "action_instruction": "中美10Y利差深度倒挂至-3.45%（中债1.56% vs 美债5.08%），外部稳汇率（USD/CNH）约束国内央行大幅降息空间，同时压制离岸港股分母端外资回流；权益配置宜偏重内需自主可控、上游紧缺资源与A股红利底仓。"
       },
       {
         "id": "RULE_CN_ASSET_FAMINE",
@@ -899,7 +899,7 @@
         "status": "neutral",
         "status_label": "期现结构分化",
         "trigger_condition": "显性库存5年分位<25% 且 现货升水(Back) 触发资源进攻；Contango且库存>=35% 触发伪红利排雷",
-        "current_reading": "强Back低库存: 阴极铜 | Contango排雷: 螺纹钢 | DXY 105.22",
+        "current_reading": "强Back低库存: 阴极铜 | Contango排雷: 螺纹钢 | DXY 104.95",
         "action_instruction": "大宗商品期现结构呈品种间分化，严格遵循“只做低库存+Back升水龙头、规避Contango累库伪红利”原则。"
       }
     ],
@@ -952,9 +952,9 @@
     },
     "soft_reports": {
       "trading_perspective": {
-        "title": "【今日总纲·交易视角】海外高实际利率(2.91%)杀概念 vs 国内10月M1-M2改善(-2.7%) · 锁定「55%短债真红利 + 45%铜矿/算力真景气」",
-        "core_marginal_change": "① 国内资金与信用破冰：12-04货币网FDR007报1.27%（R-DR分层仅3.0bp），10月M1-M2剪刀差收窄至-2.7%（环比+1.3pct），10Y中债1.56%推升沪深300 ERP至6.22%。\n② 海外分母与流动性底线：10Y美债5.07%（实际利率2.91% + 通胀2.13%），ON RRP仅剩0.94B、TGA 962.7B，银行准备金2905.42B（破3000B充裕线）。\n③ 大宗仓单与产业链分化：上期所12-04铜仓单报2,020 吨（日增 +0吨 (2026-12-04)，期货近月月差+4630元）；沪铝(-1.30%) vs 氧化铝(-0.27%)，黑钨无当日新长单。",
-        "transmission_logic": "① 海外分母冲高预警：10Y美债报5.07%（5日+16.0bp）、实际利率2.91%、准备金2905.42B，海外贴现率上冲严厉压制高估值题材。\n② 国内分子端破冰 + 资产荒底仓：10月M1-M2收窄至-2.7%（环比+1.3pct），10Y中债1.56% + FDR007 1.27%，既支撑央企真红利底仓（长江电力/中国移动），又激活顺周期高自给资源与工控修复。\n③ 多空鲜明表态：看多【高自给铜矿(紫金) + 放量算力龙头(中际旭创12-04成交236.76亿(-9.12%))】；把【外购氧化铝受成本挤压的云铝股份(沪铝-1.30% vs 氧化铝-0.27%)】降为待确认；剔除【无日频新长单的黑钨链与淡季螺纹钢】。",
+        "title": "【今日总纲·交易视角】海外高实际利率(2.95%)杀概念 vs 国内10月M1-M2改善(-2.7%) · 锁定「55%短债真红利 + 45%铜矿/算力真景气」",
+        "core_marginal_change": "① 国内资金与信用破冰：12-04货币网FDR007报1.27%（R-DR分层仅3.0bp），10月M1-M2剪刀差收窄至-2.7%（环比+1.3pct），10Y中债1.56%推升沪深300 ERP至6.22%。\n② 海外分母与流动性底线：10Y美债5.08%（实际利率2.95% + 通胀2.11%），ON RRP仅剩0.5B、TGA 962.7B，银行准备金2905.42B（破3000B充裕线）。\n③ 大宗仓单与产业链分化：上期所12-04铜仓单报2,020 吨（日增 +0吨 (2026-12-04)，期货近月月差+4630元）；沪铝(-1.30%) vs 氧化铝(-0.27%)，黑钨无当日新长单。",
+        "transmission_logic": "① 海外分母冲高预警：10Y美债报5.08%（5日+23.0bp）、实际利率2.95%、准备金2905.42B，海外贴现率上冲严厉压制高估值题材。\n② 国内分子端破冰 + 资产荒底仓：10月M1-M2收窄至-2.7%（环比+1.3pct），10Y中债1.56% + FDR007 1.27%，既支撑央企真红利底仓（长江电力/中国移动），又激活顺周期高自给资源与工控修复。\n③ 多空鲜明表态：看多【高自给铜矿(紫金) + 放量算力龙头(中际旭创12-04成交236.76亿(-9.12%))】；把【外购氧化铝受成本挤压的云铝股份(沪铝-1.30% vs 氧化铝-0.27%)】降为待确认；剔除【无日频新长单的黑钨链与淡季螺纹钢】。",
         "action_instructions": [
           "① 仓位指令：防守 55%（短债30% + 央企真红利25%）: 进攻 45%（AI算力20% + 紧缺资源15% + 工控/Agent 10%）。",
           "② 明日重点看谁：进攻首选 300308 中际旭创（量价与TSMC月报高景气核对）与 601899 紫金矿业（铜仓单连降+期货Back）；底仓持 600900 长江电力 / 600941 中国移动。",
@@ -1355,7 +1355,7 @@
       "spotRefNote": "上金所 Au99.99 每日收盘实取 (782.49元/克，日-0.45%)",
       "spotObsDate": "2026-12-04 (上金所日行情)",
       "data_status": "updated",
-      "cycleStage": "10Y TIPS实际利率(2.91%)约束短线 · 央行购金托底",
+      "cycleStage": "10Y TIPS实际利率(2.95%)约束短线 · 央行购金托底",
       "capexLink": "对冲美国财政赤字与信用货币稀释的战略底仓",
       "firstHandNote": "2026-12-04上期所沪金主力AU2702收报784.26元/克(-0.16%)，上金所Au99.99报782.49元/克，期现基差-1.77元/克(-0.23%)。",
       "forwardCurve": [
@@ -1401,7 +1401,7 @@
       "fundamentalGrade": "PRECIOUS_HEDGE",
       "gradeLabel": "央行购金底仓 · 实际利率约束",
       "gradeBadgeColor": "amber",
-      "gradeSummary": "10Y TIPS实际利率(2.91%)处高位对金价构成短线分母约束，上金所Au99.99(782.49元/克)与央行购金封锁中期下行空间，宜待实际利率回落分批配置。",
+      "gradeSummary": "10Y TIPS实际利率(2.95%)处高位对金价构成短线分母约束，上金所Au99.99(782.49元/克)与央行购金封锁中期下行空间，宜待实际利率回落分批配置。",
       "allowOffense": true,
       "pseudoDividendWarning": false,
       "trend_10d": [
@@ -1734,17 +1734,16 @@
         "tungsten"
       ],
       "commodity": "超硬材料 / 碳化钨工具",
-      "price": 8.09,
-      "changePct": -5.71,
-      "turnoverYi": 0.51,
-      "vsCsi300Pct": -5.31,
-      "quoteDate": "2026-12-03",
+      "price": 7.59,
+      "changePct": -6.18,
+      "turnoverYi": 0.34,
+      "vsCsi300Pct": -4.85,
+      "quoteDate": "2026-12-04",
       "announcementDate": "2026-11-05 (11月上半月钨长单)",
       "selfSufficiency": "金刚石与硬质合金超硬工具（注：碳化钨亦为原材料成本项，需验证向下游顺价能力）",
       "firstHandCatalyst": "黑钨长单停留在11-05数据且无日频行情源，11-19成交额仅0.09亿元、日跌-4.95%，已撤下自动强共振评级",
       "cancelCondition": "无新一期钨企长单报价或成交额低于0.2亿元时，仅作观察，不列入次日进攻候选",
       "trend_10d": [
-        6.47,
         6.79,
         6.84,
         6.5,
@@ -1753,10 +1752,10 @@
         7.41,
         8.85,
         8.58,
-        8.09
+        8.09,
+        7.59
       ],
       "trend_dates": [
-        "11-20",
         "11-23",
         "11-24",
         "11-25",
@@ -1765,7 +1764,8 @@
         "11-30",
         "12-01",
         "12-02",
-        "12-03"
+        "12-03",
+        "12-04"
       ],
       "resonanceGrade": "CACHE_WATCH",
       "actionLabel": "长单/公告观察 · 暂停自动强共振",
@@ -1784,7 +1784,7 @@
       "commodity": "高端钛合金 / 超导线材",
       "price": 45.85,
       "changePct": 4.75,
-      "turnoverYi": 11.91,
+      "turnoverYi": 1204.88,
       "vsCsi300Pct": 6.08,
       "quoteDate": "2026-12-04",
       "announcementDate": "2026-10-29 (三季报合同负债核验)",
@@ -1832,7 +1832,7 @@
       "commodity": "黄金 (国内主力矿山)",
       "price": 23.78,
       "changePct": -3.06,
-      "turnoverYi": 15.65,
+      "turnoverYi": 15.96,
       "vsCsi300Pct": -1.73,
       "quoteDate": "2026-12-04",
       "announcementDate": "2026-10-30 (三季报自产金核验)",
@@ -1880,7 +1880,7 @@
       "commodity": "黄金 (加纳金矿)",
       "price": 35.42,
       "changePct": -8.24,
-      "turnoverYi": 16.42,
+      "turnoverYi": 17.35,
       "vsCsi300Pct": -6.91,
       "quoteDate": "2026-12-04",
       "announcementDate": "2026-10-28 (三季报加纳矿产金核验)",
@@ -1926,17 +1926,16 @@
         "crude"
       ],
       "commodity": "原油 / 油田工程技术服务",
-      "price": 32.92,
-      "changePct": -2.8,
-      "turnoverYi": 0.94,
-      "vsCsi300Pct": -2.4,
-      "quoteDate": "2026-12-03",
+      "price": 31.38,
+      "changePct": -4.68,
+      "turnoverYi": 0.73,
+      "vsCsi300Pct": -3.35,
+      "quoteDate": "2026-12-04",
       "announcementDate": "2026-10-29 (三季报油服营收核验)",
       "selfSufficiency": "中石油/中海油油田化学与地面工程服务商（业绩取决于上游油企CapEx结算而非单日油价）",
       "firstHandCatalyst": "INE原油近月SC2612虽升水主力+9.4元/桶，但个股11-19收跌-4.15%（成交额0.49亿元），短期走势与单日油价背离",
       "cancelCondition": "日成交额不足1亿元且相对基准走弱(-4.18pct)时，仅作跟踪，不触发次日交易",
       "trend_10d": [
-        30.71,
         30.99,
         31.24,
         29.5,
@@ -1945,10 +1944,10 @@
         33.49,
         33.27,
         33.87,
-        32.92
+        32.92,
+        31.38
       ],
       "trend_dates": [
-        "11-20",
         "11-23",
         "11-24",
         "11-25",
@@ -1957,7 +1956,8 @@
         "11-30",
         "12-01",
         "12-02",
-        "12-03"
+        "12-03",
+        "12-04"
       ],
       "resonanceGrade": "NEUTRAL_WATCH",
       "actionLabel": "期现均衡观察 · 结合量价跟踪",
