@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-12 21:43:01 CST",
+    "updated_at": "2026-12-13 19:42:36 CST",
     "equity_quote_date": "2026-12-11 (T-1已收盘前复权)",
     "benchmark_note": "沪深300 (000300.SH): 3989.75 (-0.68%)",
     "data_source": "FRED API (9项) + ChinaMoney/AkShare (7项) + 跨资产比价(4项) + SHFE/INE/SGE大宗期现库存(6项)",
@@ -1808,7 +1808,7 @@
       "commodity": "高端钛合金 / 超导线材",
       "price": 45.74,
       "changePct": -1.87,
-      "turnoverYi": 581.98,
+      "turnoverYi": 5.8,
       "vsCsi300Pct": -1.19,
       "quoteDate": "2026-12-11",
       "announcementDate": "2026-10-29 (三季报合同负债核验)",
@@ -1950,17 +1950,16 @@
         "crude"
       ],
       "commodity": "原油 / 油田工程技术服务",
-      "price": 30.69,
-      "changePct": 0.49,
-      "turnoverYi": 0.5,
-      "vsCsi300Pct": -0.04,
-      "quoteDate": "2026-12-10",
+      "price": 29.68,
+      "changePct": -3.29,
+      "turnoverYi": 0.61,
+      "vsCsi300Pct": -2.61,
+      "quoteDate": "2026-12-11",
       "announcementDate": "2026-10-29 (三季报油服营收核验)",
       "selfSufficiency": "中石油/中海油油田化学与地面工程服务商（业绩取决于上游油企CapEx结算而非单日油价）",
       "firstHandCatalyst": "INE原油近月SC2612虽升水主力+9.4元/桶，但个股11-19收跌-4.15%（成交额0.49亿元），短期走势与单日油价背离",
       "cancelCondition": "日成交额不足1亿元且相对基准走弱(-4.18pct)时，仅作跟踪，不触发次日交易",
       "trend_10d": [
-        32.65,
         33.49,
         33.27,
         33.87,
@@ -1969,10 +1968,10 @@
         30.67,
         31.0,
         30.54,
-        30.69
+        30.69,
+        29.68
       ],
       "trend_dates": [
-        "11-27",
         "11-30",
         "12-01",
         "12-02",
@@ -1981,7 +1980,8 @@
         "12-07",
         "12-08",
         "12-09",
-        "12-10"
+        "12-10",
+        "12-11"
       ],
       "resonanceGrade": "BACK_SUPPORT",
       "actionLabel": "期货Back支撑 · 结合量价跟踪",
@@ -2046,7 +2046,7 @@
       "commodity": "10Y中债(1.58%) 险资OCI类债锚",
       "price": 30.64,
       "changePct": 1.12,
-      "turnoverYi": 47.77,
+      "turnoverYi": 47.71,
       "vsCsi300Pct": 1.8,
       "quoteDate": "2026-12-11",
       "announcementDate": "2026-10-31 (三季报来水与发电量公告)",
@@ -2090,7 +2090,7 @@
       "bucketLabel": "防御 · 央国企真红利",
       "price": 105.35,
       "changePct": 0.61,
-      "turnoverYi": 12.96,
+      "turnoverYi": 13.01,
       "vsCsi300Pct": 1.29,
       "quoteDate": "2026-12-11",
       "announcementDate": "2026-10-22 (三季报经营现金流与派息指引)",
